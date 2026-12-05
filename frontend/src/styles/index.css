@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #FFFDF7;
+  --bg-paper: #FFF6E5;
+  --ink: #18181B;
+  --accent-yellow: #FFE600;
+  --accent-cyan: #38BDF8;
+  --accent-pink: #FF6B9D;
+  --accent-mint: #4ADE80;
+  --accent-lilac: #C084FC;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-main);
+  color: var(--ink);
+  font-family: "Fredoka", ui-rounded, "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-code {
+  font-family: "Space Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Subtle cartoon dot-grid background */
+.ghost-grid-bg {
+  background-color: var(--bg-main);
+  background-image: radial-gradient(rgba(24, 24, 27, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Neo-brutalist card & button primitives */
+.toon-card {
+  background-color: #FFFFFF;
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  box-shadow: 4px 4px 0px var(--ink);
+}
+
+.toon-card-paper {
+  background-color: var(--bg-paper);
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  box-shadow: 4px 4px 0px var(--ink);
+}
+
+.toon-btn {
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  box-shadow: 2px 2px 0px var(--ink);
+  transition: transform 80ms ease, box-shadow 80ms ease, background-color 120ms ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.toon-btn:hover:not(:disabled) {
+  filter: brightness(0.98);
+}
+
+.toon-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px var(--ink);
+}
+
+.toon-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.toon-pill {
+  border: 2px solid var(--ink);
+  border-radius: 9999px;
+  box-shadow: 2px 2px 0px var(--ink);
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+
+.toon-pill:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px var(--ink);
+}
+
+.toon-input {
+  background-color: #FFFFFF;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  color: var(--ink);
+  outline: none;
+  transition: box-shadow 120ms ease;
+}
+
+.toon-input:focus {
+  box-shadow: 3px 3px 0px var(--ink);
+}
+
+/* Pink wavy underline for GHOSTLAB title */
+.pink-wavy-underline {
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--accent-pink);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+
+/* Hide scrollbars while keeping horizontal scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
